@@ -60,7 +60,9 @@
 代码如下：
 
 
-`#include<cstdio>
+`
+
+#include<cstdio>
 
 #include<cstdlib>
 
@@ -123,7 +125,7 @@ int dfs(int t){
     }
 
 }`
-
+`
 int main(){
 
     cin>>n;
@@ -133,4 +135,4 @@ int main(){
     return 0;
 
 }
-
+`
