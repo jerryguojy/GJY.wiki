@@ -125,14 +125,17 @@ int dfs(int t){
     }
 
 }`
-`
-int main(){
 
-    cin>>n;
+`
+`int main()`
+`{`
+
+    `cin>>n;`
 
     dfs(n);
 
     return 0;
 
+`
 }
 `
