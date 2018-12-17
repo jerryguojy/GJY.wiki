@@ -57,41 +57,79 @@
 当t=2时分裂成2
 当t>2时分裂成2的n次方+d(2的n次方<t,2的n+1次方>t)
 
-代码如下：`#include<cstdio>
+代码如下：
+`
+#include<cstdio>
+
 #include<cstdlib>
+
 #include<iostream>
+
 #include<algorithm>
+
 using namespace std;
+
 int n;
+
 int dfs(int t){
+
     if(t==0)return 0;
+
     int j=1,i;
+
     for(i=1;i<=20;i++)
+
 	{
+
         j*=2;
+
         if(j>t)
+
 		{
+
             j/=2;
+
             i--;
+
             break;
+
         }
+
     }
+
     if(i==1)cout<<"2";
+
     if(i==0)cout<<"2(0)";
+
     if(i>1)
+
 	{
+
         cout<<"2(";
+
         dfs(i);
+
         cout<<")";
+
     }
+
     if(t-j>0){
+
         cout<<"+";
+
         dfs(t-j);
+
     }
+
 }
+
 int main()
+
 {
     cin>>n;
+
     dfs(n);
+
     return 0;
+
 }`
