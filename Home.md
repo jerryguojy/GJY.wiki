@@ -58,78 +58,78 @@
 当t>2时分裂成2的n次方+d(2的n次方<t,2的n+1次方>t)
 
 代码如下：
-`
-#include<cstdio>
 
-#include<cstdlib>
+`#include<cstdio>`
 
-#include<iostream>
+`#include<cstdlib>`
 
-#include<algorithm>
+`#include<iostream>`
 
-using namespace std;
+`#include<algorithm>`
 
-int n;
+`using namespace std;`
 
-int dfs(int t){
+`int n;`
 
-    if(t==0)return 0;
+`int dfs(int t){`
 
-    int j=1,i;
+    `if(t==0)return 0;`
 
-    for(i=1;i<=20;i++)
+    `int j=1,i;`
 
-	{
+    `for(i=1;i<=20;i++)`
 
-        j*=2;
+	`{`
 
-        if(j>t)
+        `j*=2;`
 
-		{
+        `if(j>t)`
 
-            j/=2;
+		`{`
 
-            i--;
+            `j/=2;`
 
-            break;
+            `i--;`
 
-        }
+            `break;`
 
-    }
+        `}`
 
-    if(i==1)cout<<"2";
+    `}`
 
-    if(i==0)cout<<"2(0)";
+    `if(i==1)cout<<"2";`
 
-    if(i>1)
+    `if(i==0)cout<<"2(0)";`
 
-	{
+    `if(i>1)`
 
-        cout<<"2(";
+	`{`
 
-        dfs(i);
+        `cout<<"2(";`
 
-        cout<<")";
+        `dfs(i);`
 
-    }
+        `cout<<")";`
 
-    if(t-j>0){
+    `}`
 
-        cout<<"+";
+    `if(t-j>0){`
 
-        dfs(t-j);
+        `cout<<"+";`
 
-    }
+        `dfs(t-j);`
 
-}
+    `}`
 
-int main()
+`}`
 
-{
-    cin>>n;
+`int main()`
 
-    dfs(n);
+`{`
+    `cin>>n;`
 
-    return 0;
+    `dfs(n);`
 
-}`
+    `return 0;`
+
+`}`
