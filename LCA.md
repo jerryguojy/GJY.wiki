@@ -1,15 +1,9 @@
 
 ***
 
-LCA（Least Common Ancestors），即最近公共祖先，是指在有根树中，找出某两个结点u和v最近的公共祖先。 
+LCA（Least Common Ancestors），即最近公共祖先，
 
-例如：
-
-![](file:///C:/Users/MyPC/Desktop/5TRM79.jpg)
-
-在这棵树中 1717 和 88 的LCA就是 33， 99 和 77 的LCA就是 77 。
-
-明白了LCA后，就下来我们就要探讨探讨LCA怎么求了 
+是指在有根树中，找出某两个结点u和v最近的公共祖先。 
 
 1.暴力算法
 
