@@ -5,7 +5,7 @@ LCA（Least Common Ancestors），即最近公共祖先，是指在有根树中�
 
 例如：
 
-![(file:///C:/Users/MyPC/Desktop/5TRM79.jpg)]
+![](file:///C:/Users/MyPC/Desktop/5TRM79.jpg)
 
 在这棵树中 1717 和 88 的LCA就是 33， 99 和 77 的LCA就是 77 。
 
